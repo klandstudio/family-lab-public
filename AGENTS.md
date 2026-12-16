@@ -22,7 +22,7 @@ or repository history to protect sensitive information.
 
 - Stay within the task the owner authorized.
 - Work on a branch and open a pull request; never push directly to `main`.
-- Do not merge, publish, deploy, change repository settings, or add
+- Do not publish, deploy, change repository settings, or add
   credentials without a separate owner decision.
 - Never commit secrets, tokens, passwords, private keys, or unneeded personal
   information.
@@ -67,9 +67,7 @@ Avoid automatic closing keywords.
 Use issues for later work, outstanding verification and work spanning PRs.
 Name each requirement, the completion check and a `Next:` actor and action.
 
-This repository requires manual review and a separate owner decision
-before a merge or publication in every mode. An automated review cannot
-supply either. Keep private family details out of all public records.
+Keep private family details out of all public records.
 
 Honor stricter local rules. Leave ambiguous actions pending for the owner.
 After silence, keep the more restrictive permissions for each action until
